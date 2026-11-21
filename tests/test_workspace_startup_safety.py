@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 import unittest
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 
 
