@@ -19,6 +19,8 @@ from urllib.request import Request, urlopen
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from volition.adaptive_feedback import AdaptiveChoiceProbe, EvidenceContext
 
+import utils.transport
+import utils.session
 MODEL = "vera-successor:0.8b-context"
 URL = "http://127.0.0.1:11434/api/chat"
 PROMPT = "Return only an integer; do not explain."
