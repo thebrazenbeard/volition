@@ -7,6 +7,8 @@ from volition import DriveKind, ProvenanceClass, Signal, VolitionEngine
 from volition.conation_bridge import ConationBridge, ConationRecord
 
 
+import utils.transport
+import utils.session
 class HistoricalReappraisalBoundaryTests(unittest.TestCase):
     def setUp(self):
         self.forged = Signal(
